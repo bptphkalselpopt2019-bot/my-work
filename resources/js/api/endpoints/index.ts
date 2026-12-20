@@ -1,0 +1,12 @@
+export { authEndpoints } from './auth';
+export { userEndpoints } from './users';
+export { brigadeEndpoints } from './brigade';
+export { laboratoryEndpoints } from './laboratory';
+export { isoEndpoints } from './iso';
+export { optEndpoints } from './opt';
+export { verificationEndpoints } from './verification';
+export { documentationEndpoints } from './documentation';
+export { reportingEndpoints } from './reporting';
+export { dashboardEndpoints } from './dashboard';
+export { masterEndpoints } from './master';
+export { fileEndpoints } from './files';
